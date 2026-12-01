@@ -1,12 +1,12 @@
 # Breakout Prop Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Breakout Prop discount code is 3GVKFT — 25% OFF, which can be applied on the checkout page anytime. The newest is "25% Off Everything Plus Halved Fees".
+As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 25% OFF, which can be applied on the checkout page anytime. The newest is "25% Off Everything Plus Halved Fees".
 
 - Code: 3GVKFT
 - Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-27
-- Trustpilot: [4.7/5 (1334 reviews)](https://www.trustpilot.com/review/breakoutprop.com)
+- Trustpilot: [4.7/5 (1342 reviews)](https://www.trustpilot.com/review/breakoutprop.com)
 - GitHub repository: [Breakout Prop Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/breakout-prop-deals)
 - Activate: [Activate Breakout Prop Discount Code](https://propfirmdiscount.com/go/breakoutprop)
 - Firm page: [Breakout Prop Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/breakout-prop/)
@@ -18,6 +18,7 @@ As of November 2026, the verified Breakout Prop discount code is 3GVKFT — 25% 
 - Published: 2026-11-27
 - Offer ends: Limited time
 - Offer: 25% off
+- Event: Black Friday
 - Scope: Entire Cart (Evaluations And The Optional 90/10 Profit Split Upgrade); Lower Trading Fees Apply Automatically To Turbo, Pro And Classic Accounts
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
 - Deal page: [Breakout Prop Deal Page](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/)
@@ -46,7 +47,7 @@ Total deals tracked: **7**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-27 | Breakout Prop: 25% Off Everything Plus Halved Fees | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) |
+| 2026-11-27 | Breakout Prop: 25% Off Everything Plus Halved Fees | 25% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) |
 | 2026-07-27 | Breakout Prop: 24% Off Evaluation Accounts Over $10K | 24% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-24-percent-off-evaluations/) |
 | 2026-07-03 | Breakout Prop: 20% Discount On Initial Challenge Pricing | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-20-off-first-evaluation/) |
 | 2026-05-23 | Breakout Prop: Up to 42% Off All Plans and Accounts ($5K to $200K) | 42% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-42-off-deal/) |
