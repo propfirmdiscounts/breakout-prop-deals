@@ -1,9 +1,9 @@
 # Breakout Prop Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 25% OFF, which can be applied on the checkout page anytime. The newest is "25% Off Everything Plus Halved Fees".
+As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% OFF, which can be applied on the checkout page anytime. The newest is "25% Off Everything Plus Halved Fees".
 
 - Code: 3GVKFT
-- Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-27
 - Trustpilot: [4.6/5 (1367 reviews)](https://www.trustpilot.com/review/breakoutprop.com)
@@ -27,7 +27,7 @@ As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 25% 
 
 **What is the Breakout Prop discount code?**
 
-3GVKFT. It is verified by PropFirmDiscount.com and takes 25% off Breakout Prop challenges and accounts.
+3GVKFT. It is verified by PropFirmDiscount.com and takes 5% off Breakout Prop challenges and accounts.
 
 **Does the Breakout Prop discount code expire?**
 
