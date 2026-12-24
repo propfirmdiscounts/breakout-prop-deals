@@ -1,6 +1,6 @@
 # Breakout Prop Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% OFF, which can be applied on the checkout page anytime. The newest is "25% Off Everything Plus Halved Fees".
+As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% OFF, which can be applied on the checkout page anytime. The newest is "$50K Turbo Evaluation, $180".
 
 > Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.
 >
@@ -9,23 +9,22 @@ As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% O
 - Code: 3GVKFT
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-27
-- Trustpilot: [4.6/5 (1423 reviews)](https://www.trustpilot.com/review/breakoutprop.com)
+- Last deal published: 2026-12-19
+- Trustpilot: [4.6/5 (1428 reviews)](https://www.trustpilot.com/review/breakoutprop.com)
 - GitHub repository: [Breakout Prop Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/breakout-prop-deals)
 - Activate: [Activate Breakout Prop Discount Code](https://propfirmdiscount.com/go/breakoutprop)
 - Firm page: [Breakout Prop Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/breakout-prop/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Breakout Prop API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Breakout Prop deal: 25% Off Everything Plus Halved Fees
+## Latest Breakout Prop deal: $50K Turbo Evaluation, $180
 
-- Published: 2026-11-27
-- Offer ends: Ended
-- Offer: 25% off
-- Event: Black Friday
-- Scope: Entire Cart (Evaluations And The Optional 90/10 Profit Split Upgrade); Lower Trading Fees Apply Automatically To Turbo, Pro And Classic Accounts
+- Published: 2026-12-19
+- Offer ends: Limited time
+- Offer: $50K Turbo $180
+- Scope: $50K Turbo One-Step Crypto Evaluation, Fixed Entry Fee
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Breakout Prop Deal Page](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/)
+- Deal page: [Breakout Prop Deal Page](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/)
 
 ## Breakout Prop Discount Code & Deals History FAQ
 
@@ -39,18 +38,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Breakout Prop deal?**
 
-**25% Off Everything Plus Halved Fees** — published 2026-11-27. Offer ends: Ended. The offer is 25% off.
+**$50K Turbo Evaluation, $180** — published 2026-12-19. Offer ends: Limited time. The offer is $50K Turbo $180.
 
 ---
 
 ## Breakout Prop Deals History
 
-Total deals tracked: **7**
+Total deals tracked: **8**
 
-### 2026 (4 deals)
+### 2026 (5 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-19 | Breakout Prop: $50K Turbo Evaluation, $180 | $50K Turbo $180 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/) |
 | 2026-11-27 | Breakout Prop: 25% Off Everything Plus Halved Fees | 25% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) |
 | 2026-07-27 | Breakout Prop: 24% Off Evaluation Accounts Over $10K | 24% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-24-percent-off-evaluations/) |
 | 2026-07-03 | Breakout Prop: 20% Discount On Initial Challenge Pricing | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-20-off-first-evaluation/) |
