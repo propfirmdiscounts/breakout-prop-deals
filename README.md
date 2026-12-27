@@ -20,7 +20,7 @@ As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% O
 ## Latest Breakout Prop deal: $50K Turbo Evaluation, $180
 
 - Published: 2026-12-19
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: $50K Turbo $180
 - Scope: $50K Turbo One-Step Crypto Evaluation, Fixed Entry Fee
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -38,7 +38,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Breakout Prop deal?**
 
-**$50K Turbo Evaluation, $180** — published 2026-12-19. Offer ends: Limited time. The offer is $50K Turbo $180.
+**$50K Turbo Evaluation, $180** — published 2026-12-19. Offer ends: Ended. The offer is $50K Turbo $180.
 
 ---
 
@@ -50,7 +50,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-19 | Breakout Prop: $50K Turbo Evaluation, $180 | $50K Turbo $180 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/) |
+| 2026-12-19 | Breakout Prop: $50K Turbo Evaluation, $180 | $50K Turbo $180 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-50k-turbo-evaluation-180/) |
 | 2026-11-27 | Breakout Prop: 25% Off Everything Plus Halved Fees | 25% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-25-off-entire-cart/) |
 | 2026-07-27 | Breakout Prop: 24% Off Evaluation Accounts Over $10K | 24% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-24-percent-off-evaluations/) |
 | 2026-07-03 | Breakout Prop: 20% Discount On Initial Challenge Pricing | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/breakout-prop/breakout-prop-20-off-first-evaluation/) |
