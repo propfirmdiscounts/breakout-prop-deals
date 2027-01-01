@@ -1,6 +1,6 @@
 # Breakout Prop Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Breakout Prop discount code is 3GVKFT — 5% OFF, which can be applied on the checkout page anytime. The newest is "$50K Turbo Evaluation, $180".
+As of January 2027, the verified Breakout Prop discount code is 3GVKFT — 5% OFF, which can be applied on the checkout page anytime. The newest is "$50K Turbo Evaluation, $180".
 
 > Crypto evaluation firm Breakout Prop, operating under Kraken ownership, is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. Its one-step Classic, Pro and Turbo challenges trade entry fee against drawdown room and trading costs in different ways, so profit target, consistency, profit split and payout rules deserve a side-by-side read before entering. Current deals and discount codes are listed on the separate Breakout Prop deals page.
 >
